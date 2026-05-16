@@ -1,0 +1,31 @@
+Aspire Mobile Connect in real-time & offline  Free · Designed for iPad. Not verified for macOS. View in Mac App Store        2 Ratings  3.0       Ages 4+ Years Category     Business Developer  The Aspire Software Company Language EN + 1 More Size 45 MB                       iPhone, iPad    Track, manage, and report time and materials from the field while streamlining communication between management and employees with the new Aspire Mobile app. 
+
+Stay connected - even offline. 
+View, edit, and share visit notes in real-time for seamless communication between the office and the field. No cellular or internet connectivity? No problem. Any changes you make will be saved locally to your device and uploaded as soon as you're within a serviceable area - along with any updates made to time entry or materials. 
+
+Track time with precision. 
+Accurately capture your job costs by enabling mobile reporting of the time worked and materials or supplies used on every job.
+
+Seize the day with full visibility.
+Get a complete view of your active tickets, packing lists, and indirect services from the Today tab. Need more information on a particular ticket? Dive directly into the details right from the Daily Plan view.  
+
+This app is fully integrated with the Aspire Business Management System - a complete end-to-end solution with tools to empower and improve staff efficiency, provide immediate insight into job costs and performance, and grow and manage customer relationships. 
+
+Aspire is trusted by more than 100,000 users managing over $6B in revenue. Grow faster, increase profit margins, and improve processes with an end-to-end business management platform, built to power remarkable companies. moreRatings & Reviews   3.0 out of 5 2 Ratings            What’s New     Version History  Bug fixes and enhancements 1.48 4d ago Bug fixes and enhancements 1.47 Apr 24 Added functionality to support:
+1. Updated UI and Navigation Elements
+2. User Role-Based Feature Permissions
+3. Mobile Navigation Preferences
+4. Data Sync Status for Pending Uploads
+5. Mid-Work Equipment Swap without Start/Stop Work 1.46 Apr 17 Bug fixes and improvements 1.45 Apr 2 Bug fixes and improvements 1.44 Mar 16 Bug fixes and improvements 1.43 Mar 2 Bug fixes and improvements 1.42 Feb 24 Bug fixes and improvements 1.41 Feb 20 Added functionality to support:
+1. Access to client contact information via work tickets
+2. Tomorrow view on the Daily Plan
+3. Overtime visibility for work ticket scheduled hours
+4. Mobile inactivity timeout
+5. Enhanced Ticket Schedule UI to organize visits by date 1.40 Jan 26 Bug fixes and enhancements 1.39 Jan 4 Bug fixes and performance improvements 1.37 2025-12-01 Added functionality to support weather API integration for custom forms. 1.36 2025-11-18 Bug fixes and improvements. 1.35 2025-10-30 Bug fixes and improvements 1.34 2025-10-15 Added functionality to support:
+1. Performance improvements
+2. Push notifications for assigned issues & stale data alerts 1.33 2025-09-24 Bug fixes and performance improvements 1.31.0 2025-07-25 Added functionality to support Dynamic Translation 1.30.0 2025-07-22 Bug fixes and performance improvements 1.29.0 2025-06-13 Added functionality to support Equipment Inspections 1.28.0 2025-05-30 Bug fixes and improvements 1.27.0 2025-05-07 Added functionality to support:
+1. Sandbox Environment
+2. Scheduled Equipment
+3. Late Lunch Waiver Reporting Enhancements 1.26.1 2025-04-20 Bug fixes and improvements 1.25 2025-03-28 Bug fixes and improvements 1.24 2025-02-27 Added functionality to support:
+1. Barcode scanning for material selection
+2. Correction request workflow 1.23 2025-02-25 Bug fixes and improvements 1.22.1 2025-01-08  Bug fixes and enhancements Version 1.48 4d agoApp Privacy     App Privacy  The developer, The Aspire Software Company, indicated that the app’s privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the developer’s privacy policy . To help you better understand the developer’s responses, see Privacy Definitions and Examples . Privacy practices may vary, for example, based on the features you use or your age. Learn More     Data Linked to You The following data, which may be collected and linked to your identity, may be used for the following purposes:  Analytics  Contact Info Email Address Identifiers User IDDevice ID Usage Data Product Interaction Diagnostics Crash DataPerformance DataOther Diagnostic Data App Functionality  Location Precise Location Contact Info Email Address User Content Photos or Videos Identifiers User IDDevice ID Usage Data Product Interaction Diagnostics Crash DataPerformance DataOther Diagnostic Data  The developer, The Aspire Software Company, indicated that the app’s privacy practices may include handling of data as described below. For more information, see the developer’s privacy policy .   Data Linked to You The following data may be collected and linked to your identity:  Location  Contact Info  User Content  Identifiers  Usage Data  Diagnostics    Privacy practices may vary, for example, based on the features you use or your age. Learn More Accessibility    The developer has not yet indicated which accessibility features this app supports. Learn More Information   Seller Aspire LLC Apps  Size 45 MB  Category Business  Compatibility Requires iOS 15.8 or later.  iPhoneRequires iOS 15.8 or later.  iPadRequires iPadOS 15.8 or later.  iPod touchRequires iOS 15.8 or later.  MacRequires macOS 13.0 or later and a Mac with Apple M1 chip or later.  Apple VisionRequires visionOS 1.0 or later.  Languages English and Spanish  Age Rating 4+  4+ Learn More  Copyright ©2023 Aspire Software. All rights reserved.   Developer Website Privacy Policy More by The Aspire Software Company     View      Crew Control Schedule Track Time, Estimate & Invoice  You Might Also Like     View      LMN Crew Communication & Time Tracking View      Azuga FleetMobile Business View      FuelCloud Business View      Sitefotos Photo documentation App View      UtilizeCore Modern Business View      SiteOne SiteOne Landscape Supply View      Service Autopilot Business View      Yeti Software Business View      WeatherTRAK Mobile 3 Smart Irrigation View      Indigo Mobile Business

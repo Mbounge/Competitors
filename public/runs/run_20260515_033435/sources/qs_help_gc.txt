@@ -1,0 +1,163 @@
+Scorekeeping and Stats
+    
+              
+      Updated
+                3 months ago
+                
+              
+            
+   
+
+
+
+  
+    
+      
+
+    
+  
+
+
+
+  
+ 
+  
+    In this Article
+    
+      Score a GameMultiple ScorekeepersView Season Stats
+    
+  
+    
+    
+    
+      
+        
+          Staff members of baseball, softball, basketball, field hockey, football, hockey, lacrosse, rugby, soccer, volleyball, and water polo teams can keep score of their games directly in GameChanger. Through the use of the scorekeeping feature, made by GameChanger, Team Staff can easily track each play while generating 150+ stats and spray charts for each player on their team.Stats are not yet available for football.Score a Game
+
+Schedule a game from the team's Schedule tab or the Events tab.
+On game day, tap into the game you'd like to score or use the scoring widget from the Home tab
+Choose the Score Game option.
+You can use the Starting Lineups feature to enter your team's lineup beforehand to save time while you are at the field. You can quickly add your opponent's lineup after entering scorekeeping. Multiple ScorekeepersNeed to switch scorekeepers mid-game? No problem. GameChanger makes it easy for someone else to take over without missing a play.An internet connection is required to transfer scoring to another user.To hand off scoring to another user:
+Have the first scorekeeper select Exit Current Game (iOS) or Exit Game (Android) from the scoring menu.
+Have the second scorekeeper open the event on the Info tab.
+The second scorekeeper should then select Resume Scoring from that tab.  
+If the event still says “Score Game” - do not start scoring. This indicates that the first scorekeeper’s data has not finished syncing, and beginning a new stream may overwrite it. View Season Stats
+Tap into your team from the Home tab.
+Click the Stats tab.
+
+For Baseball/Softball teams, you can toggle through the Batting, Pitching, and Fielding stats, and switch between standard and advanced stat tables as needed.
+Under the Fielding stats tab, you can also change the stat table to view Innings Played by position. 
+
+For a more in-depth look, tap a specific stat category to sort high to low for that stat, and tap again to sort low to high. You can also use the Stat Filters feature to view data from specific games.
+
+          
+        
+      
+
+      
+    
+   
+  
+  
+    
+      Need Additional Help?
+      Here are a few more resources to get you back in the game.
+      
+              
+        
+          
+            
+            GameChanger Users
+            Ask our Community on Facebook
+          
+        
+        
+          
+            
+            GameChanger Basketball
+            Ask our Basketball community on Facebook.
+          
+        
+          
+            
+            GameChanger on Reddit
+            Ask our user community on Reddit.
+          
+        
+          
+            
+            Contact Support
+            Our support team is ready to assist.
+          
+        
+      
+      
+    
+  
+  
+  
+
+
+    Contents
+   Getting Started as a Coach 
+            Getting Started as a Coach
+           
+            What's New
+           Team Management 
+            Team Creation
+           
+            Individual Team Management
+           
+            Team Community Invitations
+           
+            Leagues/ Tournaments
+           Following Teams & Games 
+            Team Search
+           
+            Viewing Video
+           
+            Highlight Clips
+           
+            Game Content
+           Scorekeeping 
+            All Sports
+           
+                Scorekeeping and Stats
+              
+                Practice Scorekeeping
+              
+                Offline Scorekeeping
+              
+                Finalizing Games
+              
+                Scrimmages
+              
+                Scoring a Forfeit
+              
+                GameChanger University
+              
+                View and Share Box Score PDFs
+              
+            Baseball/ Softball General Scorekeeping ⚾️🥎
+           
+            Baseball/ Softball Specific Plays ⚾️🥎
+           
+            Basketball 🏀
+           
+            Volleyball 🏐
+           
+            Goal Sports 🏈⚽️🥍🏒🏉
+           Creating Live Streams 
+            Stream Setup
+           
+            Stream Settings
+           
+            External Cameras
+           Account Management 
+            Account Settings
+           
+            Subscriptions
+           
+            Communication
+           
+            Athlete Profiles

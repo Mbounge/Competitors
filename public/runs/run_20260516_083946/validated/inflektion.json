@@ -1,0 +1,58 @@
+{
+  "name": "Inflektion",
+  "url": "https://www.inflektion.ai/",
+  "source_url": "https://www.linkedin.com/posts/ian-lenny-056a3a14_slash-your-cpa-by-3050-with-one-strategy-activity-7373709890927767553-hqBh",
+  "source_context": "Use influencer-specific landing pages or software like Inflektion , Goaffpro or Upfluence to prove ROI and automate payouts.",
+  "found_in_wave": "E",
+  "intelligence_urls": [],
+  "verification": {
+    "name": "Inflektion",
+    "official_url": "https://www.inflektion.ai/",
+    "developer_name": "Inflektion",
+    "is_verified": true,
+    "confidence": 0.78,
+    "visual_match_score": 1.0,
+    "text_match_score": 0.56,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [],
+    "conflicts": [],
+    "notes": "visual=1.00 text=0.56 conflicts=0"
+  },
+  "identity_verified": true,
+  "identity_confidence": 0.78,
+  "description": "Inflektion is an AI-powered partnership marketing platform designed to automate and scale influencer and brand collaborations through personalized funnels. It focuses on driving measurable growth for brands, agencies, and influencers by streamlining the partnership lifecycle and performance tracking.",
+  "platform": "web",
+  "has_mobile_app": false,
+  "app_store_url": "",
+  "play_store_url": "",
+  "pricing_tier": "high",
+  "geography": "global",
+  "quick_scan_text": "unlock next level growth with automation and personalization\n        The only platform with\n          personalized funnels to scale\n          partnership marketing for\n          \n             Influencers\n             Brands\n             Agencies\n          \n        \n        \n          See Inflektion in Action",
+  "internal_links": [
+    "https://inflektion.ai/pricing"
+  ],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nunlock next level growth with automation and personalization\n        The only platform with\n          personalized funnels to scale\n          partnership marketing for\n          \n             Influencers\n             Brands\n             Agencies\n          \n        \n        \n          See Inflektion in Action\n\n=== https://inflektion.ai/pricing ===\nChoose the Perfect Plan to Fuel Your Growth\n        Find the right fit for your growth. From startups scaling up to established brands expanding, elevate your partner channel and drive results.\n      \n      \n        \n          Starter\n          \n            $495\n            +PerformanceRevShare\n          \n          Per Month, no long term contract\n          \n            Get Started\n          \n        \n        \n          Growthmost popular\n          \n            $1495\n            +PerformanceRevShare\n          \n          Per Month, no long term contract\n          \n            Get Started\n          \n        \n        \n          Enterprise\n          \n            $2495\n            +PerformanceRevShare\n          \n          Per Month, no long term contract\n          \n            Get Started\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 1.0,
+  "same_tier_score": 0.9,
+  "same_geo_score": 0.9,
+  "direct_substitute_score": 1.0,
+  "composite_score": 0.974,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "Inflektion and Linksta target the exact same buyer—marketing managers and brands—seeking to automate performance-based influencer marketing. Both platforms prioritize ROI-driven results and offer tools to scale partnership channels through automation and tracking, making them direct substitutes in a procurement cycle.",
+  "evidence_quotes": [
+    "personalized funnels to scale partnership marketing for Influencers Brands Agencies",
+    "elevate your partner channel and drive results",
+    "unlock next level growth with automation and personalization"
+  ],
+  "evidence_urls": [
+    "https://www.inflektion.ai/"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

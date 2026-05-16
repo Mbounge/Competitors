@@ -1,0 +1,79 @@
+{
+  "name": "Importsports.Ca",
+  "url": "https://importsports.ca/family-advising",
+  "source_url": "USHL recruiting platforms for players",
+  "source_context": "Found via: USHL recruiting platforms for players",
+  "found_in_wave": "A",
+  "verification": {
+    "name": "Importsports.Ca",
+    "official_url": "https://importsports.ca/family-advising",
+    "developer_name": "Importsports.Ca",
+    "is_verified": false,
+    "confidence": 0.7,
+    "visual_match_score": 1.0,
+    "text_match_score": 0.4,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [
+      {
+        "store": "appstore",
+        "url": "https://apps.apple.com/ca/app/ca-imports/id6754309220",
+        "app_name": "CA Imports",
+        "developer_name": "Pomegranate Technologies, Inc.",
+        "developer_id": null,
+        "description": "Our mobile app lets you search our complete product catalog, manage and update your ordering guide, a",
+        "rating": "",
+        "review_count": "",
+        "icon_description": "A black rounded square containing a white logo with a stylized 'C' and 'A' intertwined with a graphic element resembling a wine glass or food service symbol, with the text 'CALIFORNIA IMPORTS' below.",
+        "screenshot_path": "runs/run_20260515_033435/screenshots/appstore_importsports_ca.png",
+        "visual_match_score": 0.0,
+        "is_official": false,
+        "confidence": 1.0,
+        "verification_notes": "The App Store listing is for a food distribution company called 'California Imports' developed by a third-party tech firm. The target company 'Importsports.Ca' is a hockey scouting and advisory service; the two entities are entirely unrelated."
+      }
+    ],
+    "conflicts": [
+      {
+        "type": "brand_name_mismatch",
+        "expected": "Importsports.Ca",
+        "found": "Not explicitly shown in this crop",
+        "url": "https://importsports.ca/family-advising"
+      }
+    ],
+    "notes": "visual=1.00 text=0.40 conflicts=1"
+  },
+  "identity_verified": false,
+  "identity_confidence": 0.7,
+  "description": "Import Sports Management (ISM) is a hockey advisory and representation firm that provides personalized roadmaps for players aiming for junior, college, and professional levels. They offer high-touch services including family advising, scholarship negotiation, and direct outreach to coaches across major North American leagues.",
+  "platform": "web",
+  "has_mobile_app": false,
+  "app_store_url": "",
+  "play_store_url": "",
+  "pricing_tier": "high",
+  "geography": "global",
+  "quick_scan_text": "Family Advising\n          THE ROAD MAP TO COLLEGE HOCKEY\n          The path from minor hockey to the next level is the most stressful thing a hockey family goes through. Everyone's got advice: coaches, other parents, guys on Twitter. Most of it's either wrong or self-serving. We cut through the noise. We sit with your family, assess where your kid actually is, and build a plan based on reality, not hope.\n          We've done this for hundreds of families. $7.7M+ in scholarship dollars secured. Players placed across the OHL, WHL, QMJHL, USHL, BCHL, NCAA D1, D3, and prep schools across North America. We know how the system works because we've been inside it from every angle.\n        \n        \n          \n            $7.7M+\n            Scholarship dollars secured for ISM families\n          \n          \n            \n              40+\n              Junior & college leagues covered\n            \n            \n              9\n              Dedicated regional family advisors\n            \n          \n          \n            Leagues Our Players Compete In\n            \n              NHLAHLOHLWHLQMJHLUSHLBCHLAJHLOJHLNAHLNCAA D1NCAA D3Prep School\n            \n          \n        \n      \n\n      \n      \n         The Timeline\n        STAGE BY STAGE\n        Every player's path looks different, but the timeline has patterns. Here's the framework we use with every family, adjusted to the individual player's situation.\n      \n\n      \n        \n          01\n          \n            Ages 13–15\n            COMPETITIVE MINOR HOCKEY\n            This is the foundation. Your kid needs to be playing AAA or the highest level available in a competitive hockey market: Ontario, Michigan, Minnesota, New England, Alberta. If you're not in one of those, you need to be realistic about what it takes to get noticed.\n            \n              \n                ⛸ On-Ice Focus\n                Power skating, edges, puck skills, hockey IQ. This is where habits get built. Bad mechanics now become impossible to fix later.\n              \n              \n                📊 Video Review\n                Start using Hudl and LiveBarn now. Not for highlights, for understanding your game. Decision making, positioning, compete level.\n              \n              \n                💪 Off-Ice Training\n                Age-appropriate strength and conditioning. Core, legs, explosiveness. Kids who start training properly at 13 have a massive advantage by 16.\n              \n              \n                📚 Academics\n                NCAA D1 requires a real GPA. Some programs want SAT/ACT scores. Start now. It's way easier to maintain grades than to dig out of a hole at 17.\n              \n            \n          \n        \n\n        \n          02\n          \n            Ages 15–17\n            EXPOSURE & DRAFT YEARS\n            This is where families start losing sleep. CHL draft is coming. USHL tryouts. Prep school applications. Everyone's got an opinion. The decisions you make at 15 and 16 set the trajectory for the next 5 years. This is where having someone who's been through the system, not just read about it, matters most.\n            \n              \n                🏒 CHL Draft Prep\n                We use our network to get real feedback, not flattery, on where the player stands and what they need to work on before the draft.\n              \n              \n                🛤 Junior Options\n                BCHL, AJHL, OJHL, NAHL: all solid development paths. Prep schools and AAA academies are real options too. We lay out every path and what each one actually leads to.\n              \n              \n                📞 Program Outreach\n                Our advisors start contacting college programs directly. Not mass emails. Real conversations with coaches to gauge interest and set realistic timelines.\n              \n              \n                ⚖️ The Big Decision\n                CHL vs NCAA vs Europe. There's no one right answer. We help families weigh scholarship money, development speed, education valu",
+  "internal_links": [],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nFamily Advising\n          THE ROAD MAP TO COLLEGE HOCKEY\n          The path from minor hockey to the next level is the most stressful thing a hockey family goes through. Everyone's got advice: coaches, other parents, guys on Twitter. Most of it's either wrong or self-serving. We cut through the noise. We sit with your family, assess where your kid actually is, and build a plan based on reality, not hope.\n          We've done this for hundreds of families. $7.7M+ in scholarship dollars secured. Players placed across the OHL, WHL, QMJHL, USHL, BCHL, NCAA D1, D3, and prep schools across North America. We know how the system works because we've been inside it from every angle.\n        \n        \n          \n            $7.7M+\n            Scholarship dollars secured for ISM families\n          \n          \n            \n              40+\n              Junior & college leagues covered\n            \n            \n              9\n              Dedicated regional family advisors\n            \n          \n          \n            Leagues Our Players Compete In\n            \n              NHLAHLOHLWHLQMJHLUSHLBCHLAJHLOJHLNAHLNCAA D1NCAA D3Prep School\n            \n          \n        \n      \n\n      \n      \n         The Timeline\n        STAGE BY STAGE\n        Every player's path looks different, but the timeline has patterns. Here's the framework we use with every family, adjusted to the individual player's situation.\n      \n\n      \n        \n          01\n          \n            Ages 13–15\n            COMPETITIVE MINOR HOCKEY\n            This is the foundation. Your kid needs to be playing AAA or the highest level available in a competitive hockey market: Ontario, Michigan, Minnesota, New England, Alberta. If you're not in one of those, you need to be realistic about what it takes to get noticed.\n            \n              \n                ⛸ On-Ice Focus\n                Power skating, edges, puck skills, hockey IQ. This is where habits get built. Bad mechanics now become impossible to fix later.\n              \n              \n                📊 Video Review\n                Start using Hudl and LiveBarn now. Not for highlights, for understanding your game. Decision making, positioning, compete level.\n              \n              \n                💪 Off-Ice Training\n                Age-appropriate strength and conditioning. Core, legs, explosiveness. Kids who start training properly at 13 have a massive advantage by 16.\n              \n              \n                📚 Academics\n                NCAA D1 requires a real GPA. Some programs want SAT/ACT scores. Start now. It's way easier to maintain grades than to dig out of a hole at 17.\n              \n            \n          \n        \n\n        \n          02\n          \n            Ages 15–17\n            EXPOSURE & DRAFT YEARS\n            This is where families start losing sleep. CHL draft is coming. USHL tryouts. Prep school applications. Everyone's got an opinion. The decisions you make at 15 and 16 set the trajectory for the next 5 years. This is where having someone who's been through the system, not just read about it, matters most.\n            \n              \n                🏒 CHL Draft Prep\n                We use our network to get real feedback, not flattery, on where the player stands and what they need to work on before the draft.\n              \n              \n                🛤 Junior Options\n                BCHL, AJHL, OJHL, NAHL: all solid development paths. Prep schools and AAA academies are real options too. We lay out every path and what each one actually leads to.\n              \n              \n                📞 Program Outreach\n                Our advisors start contacting college programs directly. Not mass emails. Real conversations with coaches to gauge interest and set realistic timelines.\n              \n              \n                ⚖️ The Big Decision\n                CHL vs NCAA vs Europe. There's no one right answer. We help families weigh scholarship money, development speed, education valu\n\n\n\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 1.0,
+  "same_tier_score": 0.7,
+  "same_geo_score": 1.0,
+  "direct_substitute_score": 0.9,
+  "composite_score": 0.934,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "ISM competes directly for the same budget and objective as GRAET: securing recruitment opportunities for hockey players. While GRAET provides a platform-based approach, ISM offers a high-touch service-based alternative that covers the same lifecycle from minor hockey to NCAA/Junior placement.",
+  "evidence_quotes": [
+    "The path from minor hockey to the next level is the most stressful thing a hockey family goes through.",
+    "Players placed across the OHL, WHL, QMJHL, USHL, BCHL, NCAA D1, D3, and prep schools across North America.",
+    "Our advisors start contacting college programs directly. Not mass emails. Real conversations with coaches to gauge interest."
+  ],
+  "evidence_urls": [
+    "https://importsports.ca/family-advising"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Mavrck",
+  "url": "https://www.mavrck.co",
+  "source_url": "https://www.meltwater.com/en/blog/best-influencer-marketing-platforms",
+  "source_context": "What Are the Best Influencer Marketing Platforms for 2026? Meltwater BuzzSumo Audiense BuzzStream Traackr Upfluence NeoReach CreatorIQ Onalytica Mavrck",
+  "found_in_wave": "A",
+  "intelligence_urls": [],
+  "verification": {
+    "name": "Mavrck",
+    "official_url": "https://www.mavrck.co",
+    "developer_name": "Mavrck",
+    "is_verified": true,
+    "confidence": 0.78,
+    "visual_match_score": 1.0,
+    "text_match_score": 0.56,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [
+      {
+        "store": "appstore",
+        "url": "https://apps.apple.com/us/app/maine-public-broadcasting-app/id1104650605",
+        "app_name": "Maine Public Broadcasting App",
+        "developer_name": "MAINE PUBLIC BROADCASTING CORPORATION",
+        "developer_id": null,
+        "description": "The maine public app allows you to watch and listen to maine public programming, from radio, TV and o",
+        "rating": "4.7",
+        "review_count": "281 Ratings",
+        "icon_description": "A circular icon with a white geometric pattern of interlocking curved lines on a dark blue background.",
+        "screenshot_path": "runs/run_20260516_083946/screenshots/appstore_mavrck.png",
+        "visual_match_score": 0.0,
+        "is_official": false,
+        "confidence": 1.0,
+        "verification_notes": "The App Store listing is for a public broadcasting service in Maine, which is entirely unrelated to the social media marketing company Mavrck (now rebranded as Later Influence)."
+      }
+    ],
+    "conflicts": [],
+    "notes": "visual=1.00 text=0.56 conflicts=0"
+  },
+  "identity_verified": true,
+  "identity_confidence": 0.78,
+  "description": "Mavrck, now rebranded as Later Influence, is an enterprise-level influencer marketing platform designed to help brands discover influencers, manage campaigns, and measure performance. It provides end-to-end automation for influencer relationships, content workflows, and ROI tracking.",
+  "platform": "web",
+  "has_mobile_app": false,
+  "app_store_url": "",
+  "play_store_url": "",
+  "pricing_tier": "high",
+  "geography": "global",
+  "quick_scan_text": "New Name. New Look.  Same Expert Service.As of January 17th, 2024, Mavrck has rebranded to Later Influence™, with a new logo and branding to better represent the future we’re building.Go to Later.comBook a Demo",
+  "internal_links": [],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nNew Name. New Look.  Same Expert Service.As of January 17th, 2024, Mavrck has rebranded to Later Influence™, with a new logo and branding to better represent the future we’re building.Go to Later.comBook a Demo\n\n\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 1.0,
+  "same_tier_score": 0.8,
+  "same_geo_score": 1.0,
+  "direct_substitute_score": 1.0,
+  "composite_score": 0.968,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "Mavrck (Later Influence) targets the exact same buyer persona—marketing managers and business owners—and solves the same core job of automating and tracking influencer marketing campaigns. It is a direct substitute that would appear on the same shortlist as Linksta for brands seeking performance-based influencer management.",
+  "evidence_quotes": [
+    "Mavrck has rebranded to Later Influence™",
+    "better represent the future we’re building",
+    "Book a Demo"
+  ],
+  "evidence_urls": [
+    "https://www.mavrck.co"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

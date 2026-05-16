@@ -1,0 +1,79 @@
+{
+  "name": "Captiv8",
+  "url": "https://captiv8.io/",
+  "source_url": "https://www.delightchat.io/blog/best-influencer-marketing-software",
+  "source_context": "Captiv8",
+  "found_in_wave": "A",
+  "intelligence_urls": [],
+  "verification": {
+    "name": "Captiv8",
+    "official_url": "https://captiv8.io/",
+    "developer_name": "Influential",
+    "is_verified": true,
+    "confidence": 0.935,
+    "visual_match_score": 1.0,
+    "text_match_score": 0.87,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [
+      {
+        "store": "appstore",
+        "url": "https://apps.apple.com/us/app/captiv8/id471298624",
+        "app_name": "CAPTIV8",
+        "developer_name": "Optimed Limited",
+        "developer_id": null,
+        "description": "CAPTIV8 for iPad is an amazing 3D animation patient education and marketing application for all eye-",
+        "rating": "5.0",
+        "review_count": "1",
+        "icon_description": "A blue circular icon with a black center and a white/blue stylized eye or lens shape.",
+        "screenshot_path": "runs/run_20260516_083946/screenshots/appstore_captiv8.png",
+        "visual_match_score": 0.0,
+        "is_official": false,
+        "confidence": 1.0,
+        "verification_notes": "The App Store listing belongs to a medical software company (Optimed Limited) and is unrelated to the influencer marketing platform Captiv8 owned by Influential. They are two different entities sharing the same name."
+      }
+    ],
+    "conflicts": [],
+    "notes": "visual=1.00 text=0.87 conflicts=0"
+  },
+  "identity_verified": true,
+  "identity_confidence": 0.935,
+  "description": "Captiv8 is an end-to-end influencer marketing platform that enables brands to discover, manage, and measure creator partnerships. It features a specialized affiliate marketing suite focused on driving commerce and providing clear attribution for performance-based campaigns.",
+  "platform": "web+ios+android",
+  "has_mobile_app": true,
+  "app_store_url": "https://apps.apple.com/us/app/captiv8-creator/id1435645023",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.captiv8.creator",
+  "pricing_tier": "high",
+  "geography": "global",
+  "quick_scan_text": "Captiv8 has been integrated into\n                Influential. \n            \n            By combining Influential’s industry-leading expertise with Captiv8’s award-winning platform, we’re strengthening our ability to deliver impactful solutions through creator-first storytelling.\n            \n                Work With Us",
+  "internal_links": [
+    "https://captiv8.io/influencer/",
+    "https://captiv8.io/commerce/",
+    "https://captiv8.io/creator-2/",
+    "https://captiv8.io/creator-signup/",
+    "https://captiv8.io/tiktok/"
+  ],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nCaptiv8 has been integrated into\n                Influential. \n            \n            By combining Influential’s industry-leading expertise with Captiv8’s award-winning platform, we’re strengthening our ability to deliver impactful solutions through creator-first storytelling.\n            \n                Work With Us\n\n=== https://captiv8.io/influencer/ ===\nINFLUENCER MARKETING SUITE\n                 Plan, Discover, Manage and  Measure Creator Partnerships in                     One Place\n                \n                Welcome to the most unified influencer solution, designed just for you. Easily create, scale, boost, and analyze every component of your influencer marketing strategy in one place.\n                \n                    Get Started\n\n=== https://captiv8.io/commerce/ ===\nMarketing suite\n                    Creator Affiliate Marketing Suite\n                            \n                    \n                    Leverage creators to drive commerce at scale with clear attribution in our complete, integrated affiliate marketing suite.\n                    Watch How\n\n=== https://captiv8.io/creator-2/ ===\nPRIZMA MGMT uses Captiv8's talent roster tools to effectively showcase our talent clients' most up to date social media statistics to potential advertising partners.                    \n\n                    \n                        -  Leila Marsh, CEO of PRIZMA MGMT\n\n=== https://captiv8.io/creator-signup/ ===\nSign UpEmailPassword Sign Up as CreatorAlready a member?Sign inTalent Manager?Sign up here© Captiv8, 2026. Terms of Service, Privacy PolicyHighlight Your Star PowerPromote your content on different channels, reach the right audience and show your personal creative voice.Collaborate with BrandsMake it easier for businesses to find you and work directly with renowned brands on sponsored content.Get Paid for ContentGet recognized and rewarded for your creative efforts. Earn money for your content. Transparent and stress-free.\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 1.0,
+  "same_tier_score": 0.9,
+  "same_geo_score": 1.0,
+  "direct_substitute_score": 1.0,
+  "composite_score": 0.984,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "Captiv8 targets the same marketing manager buyer and solves the identical core job of automating and tracking performance-based influencer campaigns. Its focus on 'clear attribution' and 'driving commerce at scale' makes it a primary substitute for Linksta's ROI-focused offering.",
+  "evidence_quotes": [
+    "Leverage creators to drive commerce at scale with clear attribution in our complete, integrated affiliate marketing suite.",
+    "Plan, Discover, Manage and Measure Creator Partnerships in One Place",
+    "Easily create, scale, boost, and analyze every component of your influencer marketing strategy in one place."
+  ],
+  "evidence_urls": [
+    "https://captiv8.io/"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

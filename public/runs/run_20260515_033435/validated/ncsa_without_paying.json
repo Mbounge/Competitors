@@ -1,0 +1,100 @@
+{
+  "name": "NCSA without paying",
+  "url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you",
+  "source_url": "https://www.ncsasports.org/ncsa-reviews#:~:text=Over%2040%2C000%20college%20coaches%20use%20NCSA%20to%20reach%20their%20recruiting%20goals.",
+  "source_context": "g they need to reach their potential on your team and at the next level. Learn More QUESTIONS? WE’VE GOT ANSWERS Can you use NCSA without paying? Yes, you can use NCSA without paying. The first step i",
+  "found_in_wave": "A",
+  "verification": {
+    "name": "NCSA without paying",
+    "official_url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you",
+    "developer_name": "Sports Recruiting USA",
+    "is_verified": false,
+    "confidence": 0.275,
+    "visual_match_score": 0.0,
+    "text_match_score": 0.55,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [
+      {
+        "store": "appstore",
+        "url": "https://apps.apple.com/us/app/ncsa-athletic-recruiting/id673859348",
+        "app_name": "",
+        "developer_name": "",
+        "developer_id": "",
+        "description": "",
+        "rating": "",
+        "review_count": "",
+        "icon_description": "No icon is visible as the App Store page displays an error message.",
+        "screenshot_path": "runs/run_20260515_033435/screenshots/appstore_ncsa_without_paying.png",
+        "visual_match_score": 0.0,
+        "is_official": false,
+        "confidence": 1.0,
+        "verification_notes": "The App Store listing is inaccessible due to an error. Furthermore, the official website shows that Sports Recruiting USA (SRUSA) and NCSA are different entities, so an NCSA app would not be the official app for SRUSA."
+      }
+    ],
+    "conflicts": [
+      {
+        "type": "brand_name_mismatch",
+        "expected": "NCSA without paying",
+        "found": "SRUSA",
+        "url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you"
+      },
+      {
+        "type": "visual_mismatch",
+        "signal": "The logo and brand name throughout the page is 'SRUSA'.",
+        "url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you"
+      },
+      {
+        "type": "visual_mismatch",
+        "signal": "The headline 'SRUSA vs. NCSA' explicitly identifies them as two different competing services.",
+        "url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you"
+      },
+      {
+        "type": "visual_mismatch",
+        "signal": "The contact email domain is 'sportsrecruitingusa.com'.",
+        "url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you"
+      },
+      {
+        "type": "visual_mismatch",
+        "signal": "The hero image features a person wearing SRUSA branded apparel.",
+        "url": "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you"
+      }
+    ],
+    "notes": "visual=0.00 text=0.55 conflicts=5"
+  },
+  "identity_verified": false,
+  "identity_confidence": 0.275,
+  "description": "NCSA is a massive, platform-based athletic recruiting network that allows student-athletes to create profiles for discovery by college coaches. The free tier provides a searchable profile in their database, serving as a foundational tool for athletes starting their recruitment journey.",
+  "platform": "web+ios+android",
+  "has_mobile_app": true,
+  "app_store_url": "https://apps.apple.com/us/app/ncsa-sports-recruiting/id603131131",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.ncsasports.athlete",
+  "pricing_tier": "free",
+  "geography": "US",
+  "quick_scan_text": "SearchWhen it comes to college recruiting, athletes and families often ask,“What’s the difference between SRUSA and NCSA?”While both companies aim to help student-athletes get recruited, the way we do it, and the experience you get, is very different. If you’re serious about your recruiting journey and want to know which path fits you best, here’s everything you need to know.🤝 Personalised vs Platform-Based ApproachSRUSA (Sports Recruiting USA) is a hands-on recruiting consultancy. That means we work personally with every athlete we represent. From building your profile to contacting coaches on your behalf, our team takes care of the details so you can focus on your sport, your studies, and your development.NCSA (Next College Student Athlete) is a recruiting platform. Athletes build an online profile in their database, and college coaches can search for athletes who match their criteria. There’s also an option to upgrade for extra tools and services, such as messaging coaches or attending webinars.💡 With SRUSA, you get a recruiter working with you. With NCSA, you’re mostly working through a system.🎯 Direct Coach Outreach vs Waiting to Be FoundAt SRUSA, we don’t wait around hoping a coach finds your profile. We take your athletic and academic background, match it to the right schools, and personally contact coaches who are a good fit for you. Many of our consultants are former college coaches or athletes themselves, so they know exactly how to pitch your potential.NCSA allows coaches to browse thousands of athlete profiles. However, unless you upgrade to a premium package, you’re responsible for most of the outreach, follow-ups, and activity on the platform. And with thousands of athletes in the system, it’s easy to get lost in the crowd.👤 One-on-One Guidance vs Self-Managed ProcessWhen you join SRUSA, you’re matched with a dedicated recruiter. They’re there every step of the way, advising on college options, reviewing game footage, helping with eligibility questions, and guiding your communication with coaches.NCSA does offer support depending on your plan, but the core model is more of a self-service system. You’ll need to watch tutorials, attend webinars, and manage your own activity on the platform to stay visible to coaches.💬 “We don’t just give you tools. We guide you through the entire journey.”💸 Pricing: One-Time vs SubscriptionAt SRUSA, we charge a one-time flat fee. That’s it. No hidden charges, no upsells, no ongoing monthly payments. You know exactly what you’re paying for, which is a full-service recruiting experience with a real person.NCSA offers a free basic profile, but many features, like contacting coaches or getting help with your highlight video, are only available with premium upgrades. These packages can range from hundreds to thousands of dollars per year, depending on the level of service.🌍 U.S. & International ReachAlthough SRUSA has built a strong reputation internationally, especially in the UK, Europe, and Australia, the majority of our athletes are actually based in the United States. We work with players from all over the country and across the world, giving us a truly global perspective and a huge network of college contacts.NCSA also has international users but is primarily U.S.-focused. Its platform model is designed for scale, not for the tailored approach that international athletes often require.✅ Why Athletes Choose SRUSAPersonal Recruiting Consultant: One point of contact throughout the processDirect Coach Communication: We speak to coaches for youNo Ongoing Payments: One fee, no surprisesTrusted by Coaches: We’re known and respected by college programs across the U.S.Selective Representation: We only work with athletes we believe we can helpReal Relationships: You’re not just another name in a databaseFinal ThoughtsIf you’re looking for tools and are confident navigating the recruiting process mostly on your own, NCSA might be an option. But if you’re looking for personalised guidance, pr",
+  "internal_links": [
+    "https://www.sportsrecruitingusa.com/about"
+  ],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nSearchWhen it comes to college recruiting, athletes and families often ask,“What’s the difference between SRUSA and NCSA?”While both companies aim to help student-athletes get recruited, the way we do it, and the experience you get, is very different. If you’re serious about your recruiting journey and want to know which path fits you best, here’s everything you need to know.🤝 Personalised vs Platform-Based ApproachSRUSA (Sports Recruiting USA) is a hands-on recruiting consultancy. That means we work personally with every athlete we represent. From building your profile to contacting coaches on your behalf, our team takes care of the details so you can focus on your sport, your studies, and your development.NCSA (Next College Student Athlete) is a recruiting platform. Athletes build an online profile in their database, and college coaches can search for athletes who match their criteria. There’s also an option to upgrade for extra tools and services, such as messaging coaches or attending webinars.💡 With SRUSA, you get a recruiter working with you. With NCSA, you’re mostly working through a system.🎯 Direct Coach Outreach vs Waiting to Be FoundAt SRUSA, we don’t wait around hoping a coach finds your profile. We take your athletic and academic background, match it to the right schools, and personally contact coaches who are a good fit for you. Many of our consultants are former college coaches or athletes themselves, so they know exactly how to pitch your potential.NCSA allows coaches to browse thousands of athlete profiles. However, unless you upgrade to a premium package, you’re responsible for most of the outreach, follow-ups, and activity on the platform. And with thousands of athletes in the system, it’s easy to get lost in the crowd.👤 One-on-One Guidance vs Self-Managed ProcessWhen you join SRUSA, you’re matched with a dedicated recruiter. They’re there every step of the way, advising on college options, reviewing game footage, helping with eligibility questions, and guiding your communication with coaches.NCSA does offer support depending on your plan, but the core model is more of a self-service system. You’ll need to watch tutorials, attend webinars, and manage your own activity on the platform to stay visible to coaches.💬 “We don’t just give you tools. We guide you through the entire journey.”💸 Pricing: One-Time vs SubscriptionAt SRUSA, we charge a one-time flat fee. That’s it. No hidden charges, no upsells, no ongoing monthly payments. You know exactly what you’re paying for, which is a full-service recruiting experience with a real person.NCSA offers a free basic profile, but many features, like contacting coaches or getting help with your highlight video, are only available with premium upgrades. These packages can range from hundreds to thousands of dollars per year, depending on the level of service.🌍 U.S. & International ReachAlthough SRUSA has built a strong reputation internationally, especially in the UK, Europe, and Australia, the majority of our athletes are actually based in the United States. We work with players from all over the country and across the world, giving us a truly global perspective and a huge network of college contacts.NCSA also has international users but is primarily U.S.-focused. Its platform model is designed for scale, not for the tailored approach that international athletes often require.✅ Why Athletes Choose SRUSAPersonal Recruiting Consultant: One point of contact throughout the processDirect Coach Communication: We speak to coaches for youNo Ongoing Payments: One fee, no surprisesTrusted by Coaches: We’re known and respected by college programs across the U.S.Selective Representation: We only work with athletes we believe we can helpReal Relationships: You’re not just another name in a databaseFinal ThoughtsIf you’re looking for tools and are confident navigating the recruiting process mostly on your own, NCSA might be an option. But if you’re looking for personalised guidance, pr\n\n=== https://www.sportsrecruitingusa.com/about ===\nWE ARE A GROUP OF FORMER COLLEGE PLAYERS AND/OR COACHES HELPING FUTURE COLEGE PLAYERS WITH THEIR COLLEGE AND PRO CAREERSOVER 90 STAFF MADE UP OF FORMER COLLEGE COACHES/PLAYERSCHECK OUT OUR STAFF\n\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 0.9,
+  "same_tier_score": 0.7,
+  "same_geo_score": 0.9,
+  "direct_substitute_score": 0.8,
+  "composite_score": 0.878,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "NCSA is the largest incumbent in the college recruiting space and offers a dedicated hockey vertical. Even at the free tier, it competes directly with GRAET for the attention of hockey families and the 'job' of hosting the athlete's digital recruiting resume.",
+  "evidence_quotes": [
+    "NCSA (Next College Student Athlete) is a recruiting platform. Athletes build an online profile in their database, and college coaches can search for athletes who match their criteria.",
+    "NCSA offers a free basic profile, but many features... are only available with premium upgrades."
+  ],
+  "evidence_urls": [
+    "https://www.sportsrecruitingusa.com/post/srusa-vs-ncsa-what-s-the-difference-and-which-is-right-for-you"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

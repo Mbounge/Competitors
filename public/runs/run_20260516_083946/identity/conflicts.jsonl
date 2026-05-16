@@ -1,0 +1,4 @@
+{"ts": "2026-05-16T10:10:35.497481+00:00", "company": "Hashtagpaid", "type": "brand_mismatch", "expected": "Hashtagpaid", "found": "#paid", "url": "https://hashtagpaid.com/"}
+{"ts": "2026-05-16T10:12:16.315485+00:00", "company": "Meltwater", "type": "brand_mismatch", "expected": "Meltwater", "found": "Not visible in screenshot", "url": "https://www.meltwater.com/en/capabilities/influencer-marketing"}
+{"ts": "2026-05-16T10:16:15.625408+00:00", "company": "Axees", "type": "brand_mismatch", "expected": "Axees", "found": "Not visible", "url": "https://axees.io/"}
+{"ts": "2026-05-16T10:22:08.664166+00:00", "company": "Shopify", "type": "brand_mismatch", "expected": "Shopify", "found": "None", "url": "https://www.shopify.com/ca/blog/influencer-marketing-platforms-to-find-creators"}

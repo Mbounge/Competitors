@@ -1,0 +1,85 @@
+{
+  "name": "Axees",
+  "url": "https://axees.io/",
+  "source_url": "influencer marketing platforms like Google Ads",
+  "source_context": "Found via: influencer marketing platforms like Google Ads",
+  "found_in_wave": "A",
+  "intelligence_urls": [],
+  "verification": {
+    "name": "Axees",
+    "official_url": "https://axees.io/",
+    "developer_name": "Not visible",
+    "is_verified": false,
+    "confidence": 0.36,
+    "visual_match_score": 0.0,
+    "text_match_score": 0.72,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [
+      {
+        "store": "appstore",
+        "url": "https://apps.apple.com/us/app/easy-sketch-pose/id1586262843",
+        "app_name": "Easy Sketch Pose",
+        "developer_name": "Arjun Gupte",
+        "developer_id": "",
+        "description": "Easy Sketch Pose allows you to draw in 2D and setup scenes in 3D..all in one app!\n\nPose characters an",
+        "rating": "2.9",
+        "review_count": "15",
+        "icon_description": "A red square with rounded corners featuring a white stylized human figure with arms outstretched.",
+        "screenshot_path": "runs/run_20260516_083946/screenshots/appstore_axees.png",
+        "visual_match_score": 0.0,
+        "is_official": false,
+        "confidence": 1.0,
+        "verification_notes": "The App Store listing is for a creative drawing tool, while the website is for a marketing investment platform. The only connection is a typo in a user review mentioning 'axees points' instead of 'axis points'."
+      }
+    ],
+    "conflicts": [
+      {
+        "type": "brand_name_mismatch",
+        "expected": "Axees",
+        "found": "Not visible",
+        "url": "https://axees.io/"
+      },
+      {
+        "type": "visual_mismatch",
+        "signal": "The name 'Axees' does not appear anywhere in the provided screenshot.",
+        "url": "https://axees.io/"
+      }
+    ],
+    "notes": "visual=0.00 text=0.72 conflicts=2"
+  },
+  "identity_verified": false,
+  "identity_confidence": 0.36,
+  "description": "Axees is an AI-powered influencer marketing platform that automates the entire campaign lifecycle from creator discovery to delivery. It positions itself as a performance-driven solution that makes influencer marketing as scalable and measurable as Google Ads for brands and agencies.",
+  "platform": "web",
+  "has_mobile_app": false,
+  "app_store_url": "",
+  "play_store_url": "",
+  "pricing_tier": "low",
+  "geography": "global",
+  "quick_scan_text": "The Future of Influencer Marketing is Here\n                        Axees makes influencer campaigns as scalable as Google Ads — but powered by authentic human connections.\n                    \n                    \n                    \n\n                    \n                        \n                            🎯 For Creators & Influencers:\n                            10x Higher Earnings + Career Security\n                            Lock in brand partnerships up to 2 years in advance. Build a sustainable creator business with predictable income, professional tools, and direct brand access — no middlemen taking your profits.\n                        \n                        \n                            🏢 For Brands & Agencies:\n                            Scale Like Google Ads, Impact Like Influencers\n                            Access any creator instantly. Launch campaigns in minutes, not months. Our AI-powered platform automates everything from discovery to delivery, giving you the reach of traditional ads with the authenticity of human storytelling.\n                        \n                    \n                    \n                    \n                        \n                            ⚡\n                            \n                                Lightning Fast\n                                Launch campaigns in under 5 minutes\n                            \n                        \n                        \n                            🎯\n                            \n                                Precision Targeting\n                                AI matches perfect creator-brand pairs\n                            \n                        \n                        \n                            💰\n                            \n                                Maximum ROI\n                                300% better performance than traditional ads\n                            \n                        \n                        \n                            🔒\n                            \n                                Secure & Trusted\n                                Built-in contracts and payment protection\n                            \n                        \n                    \n                    \n                    \n                        \n                            Google mastered web search ads\n                        \n                        \n                            Meta mastered social media ads\n                        \n                        \n                            Axees masters influencer ads — everywhere\n                        \n                    \n                    \n                    \n\n                    \n                        \n                        \n                            \n                                \n                                    \n                                    22.5K+ Creators\n                                \n                                \n                                    🏢\n                                    0+ Brands\n                                \n                                \n                                    💰\n                                    0% Platform Fee\n                                \n                            \n                        \n                    \n                \n                \n            \n        \n\n        \n        \n            \n                \n                    Ready to Invest in the Future of Marketing?\n                    Join leading VCs backing the future of influencer marketing\n                    \n                        🔐 Get Exclusive Investor Access\n                    \n                \n            \n        \n\n        \n        \n            \n                \n                    🚀 Revolutionary Platform Features\n                    The world's most advanced influencer marketing automation platform\n                \n                \n                \n                    \n                        🤖\n                        AI-Powered Crea",
+  "internal_links": [],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nThe Future of Influencer Marketing is Here\n                        Axees makes influencer campaigns as scalable as Google Ads — but powered by authentic human connections.\n                    \n                    \n                    \n\n                    \n                        \n                            🎯 For Creators & Influencers:\n                            10x Higher Earnings + Career Security\n                            Lock in brand partnerships up to 2 years in advance. Build a sustainable creator business with predictable income, professional tools, and direct brand access — no middlemen taking your profits.\n                        \n                        \n                            🏢 For Brands & Agencies:\n                            Scale Like Google Ads, Impact Like Influencers\n                            Access any creator instantly. Launch campaigns in minutes, not months. Our AI-powered platform automates everything from discovery to delivery, giving you the reach of traditional ads with the authenticity of human storytelling.\n                        \n                    \n                    \n                    \n                        \n                            ⚡\n                            \n                                Lightning Fast\n                                Launch campaigns in under 5 minutes\n                            \n                        \n                        \n                            🎯\n                            \n                                Precision Targeting\n                                AI matches perfect creator-brand pairs\n                            \n                        \n                        \n                            💰\n                            \n                                Maximum ROI\n                                300% better performance than traditional ads\n                            \n                        \n                        \n                            🔒\n                            \n                                Secure & Trusted\n                                Built-in contracts and payment protection\n                            \n                        \n                    \n                    \n                    \n                        \n                            Google mastered web search ads\n                        \n                        \n                            Meta mastered social media ads\n                        \n                        \n                            Axees masters influencer ads — everywhere\n                        \n                    \n                    \n                    \n\n                    \n                        \n                        \n                            \n                                \n                                    \n                                    22.5K+ Creators\n                                \n                                \n                                    🏢\n                                    0+ Brands\n                                \n                                \n                                    💰\n                                    0% Platform Fee\n                                \n                            \n                        \n                    \n                \n                \n            \n        \n\n        \n        \n            \n                \n                    Ready to Invest in the Future of Marketing?\n                    Join leading VCs backing the future of influencer marketing\n                    \n                        🔐 Get Exclusive Investor Access\n                    \n                \n            \n        \n\n        \n        \n            \n                \n                    🚀 Revolutionary Platform Features\n                    The world's most advanced influencer marketing automation platform\n                \n                \n                \n                    \n                        🤖\n                        AI-Powered Crea\n\n\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 1.0,
+  "same_tier_score": 0.8,
+  "same_geo_score": 0.8,
+  "direct_substitute_score": 1.0,
+  "composite_score": 0.948,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "Axees and Linksta target the exact same buyer (marketing managers and brands) and solve the same primary job: automating influencer workflows to achieve measurable ROI. Both platforms emphasize performance-based scaling and the removal of manual campaign management hurdles.",
+  "evidence_quotes": [
+    "Axees makes influencer campaigns as scalable as Google Ads",
+    "Our AI-powered platform automates everything from discovery to delivery",
+    "Launch campaigns in minutes, not months."
+  ],
+  "evidence_urls": [
+    "https://axees.io/"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

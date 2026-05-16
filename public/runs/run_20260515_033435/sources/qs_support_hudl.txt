@@ -1,0 +1,6 @@
+View the Stats ReportroleOnTeam: Administrator, Coach, Participant
+organizationClassification: Competitive, Elite
+
+Sport: basketball, volleyball, soccer, lacrosse, ice hockey
+
+Summary: This tutorial explains how to access and utilize the Stats Report in Hudl to analyze performance metrics by selecting a game, viewing detailed statistics, and filtering data by player, stat category, or date range for in-depth performance analysis.May 8, 2026Knowledge

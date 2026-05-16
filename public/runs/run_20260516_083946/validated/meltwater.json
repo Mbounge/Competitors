@@ -1,0 +1,86 @@
+{
+  "name": "Meltwater",
+  "url": "https://www.meltwater.com/en/capabilities/influencer-marketing",
+  "source_url": "influencer marketing ROI tracking software",
+  "source_context": "Found via: influencer marketing ROI tracking software",
+  "found_in_wave": "A",
+  "intelligence_urls": [],
+  "verification": {
+    "name": "Meltwater",
+    "official_url": "https://www.meltwater.com/en/capabilities/influencer-marketing",
+    "developer_name": "Usercentrics",
+    "is_verified": false,
+    "confidence": 1.0,
+    "visual_match_score": 1.0,
+    "text_match_score": 1.0,
+    "app_listing": null,
+    "play_listing": null,
+    "impostors_found": [
+      {
+        "store": "appstore",
+        "url": "https://apps.apple.com/ca/app/meltwater-mobile/id959583041",
+        "app_name": "Meltwater Mobile",
+        "developer_name": "Meltwater",
+        "developer_id": null,
+        "description": "Access real-time media and social intelligence from anywhere with Meltwater’s mobile app. Monitor bra",
+        "rating": "3.5",
+        "review_count": "4",
+        "icon_description": "A stylized eye symbol composed of concentric teal and light blue shapes on a white rounded square background.",
+        "screenshot_path": "runs/run_20260516_083946/screenshots/appstore_meltwater.png",
+        "visual_match_score": 0.9,
+        "is_official": false,
+        "confidence": 1.0,
+        "verification_notes": "While the app's branding and name align perfectly with the Meltwater website, the developer name 'Meltwater' does not match the expected developer 'Usercentrics' provided in the instructions. Per the strict rules for identifying impostors, a developer name mismatch indicates an impostor."
+      }
+    ],
+    "conflicts": [
+      {
+        "type": "brand_name_mismatch",
+        "expected": "Meltwater",
+        "found": "Not visible in screenshot",
+        "url": "https://www.meltwater.com/en/capabilities/influencer-marketing"
+      }
+    ],
+    "notes": "visual=1.00 text=1.00 conflicts=1"
+  },
+  "identity_verified": false,
+  "identity_confidence": 1.0,
+  "description": "Meltwater is a global media intelligence and social analytics suite that includes a dedicated, AI-powered influencer marketing platform. It provides end-to-end tools for influencer discovery, campaign management, and performance tracking with a specific focus on ROI and e-commerce attribution.",
+  "platform": "web+ios+android",
+  "has_mobile_app": true,
+  "app_store_url": "https://apps.apple.com/us/app/meltwater/id1173414011",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.meltwater.mobile",
+  "pricing_tier": "high",
+  "geography": "global",
+  "quick_scan_text": "Influencer marketingThe only influencer marketing solution that learns your brand's DNAPowered by personalized AI, end-to-end influencer marketing solution builds an intelligence layer around your brand — learning from your briefs, campaigns, and results to drive smarter decisions at every stage.Request a demoSee it in actionThe World’s Leading Brands Trust Meltwater Influencer MarketingLeading brands use Meltwater influencer marketing capabilities within Meltwater to move beyond spreadsheets, eliminate agency blind spots, and build performance-driven creator programs.Validated outcomesDon’t stop at comparing features. Start comparing outcomes.Independent research confirms that Meltwater helps teams increase ROI, reduce cost, and automate the work that slows campaigns down.307% ROIDo more than find creators. Triple your investment.$939K savedReduce influencer and creator costs with smarter execution and automation.80%+Efficiency boost — automate the busywork and focus on strategy.Built for every teamA complete, ROI-proving suite for every strategyMeltwater global flexes to fit your team’s goals—whether you need global governance, client-ready reporting, or direct revenue attribution.Global enterprisesReclaim control with centralized governance, HQ dashboards, and unified visibility across markets.AgencyMove faster across clients with scalable workflows, tailored discovery, and ready-to-share reporting.E-commerce teamsConnect creators to commerce with discount code tracking and real-time revenue attribution.Watch video“We use Meltwater´s Influencer Marketing Platform almost every day to search for micro and nano influencers.”Gareth CrewSocial and Digital Communications Lead EMEA at Canon$9,000in saved agency fees in one week37%campaign performance increase identified and quantifiedHow it worksFind high-impact partners, not just high follower countsMeltwater’s AI engine learns your brand and helps you discover creators who fit your goals, content style, and audience—so every decision gets smarter from the start.Train Meltwater on your brandStart with a brief or prompt about your brand persona, ideal creator style, target audience, and campaign goals.Discover stronger matchesMeltwater surfaces relevant creators from a 30M+ database based on your brand fit, content relevance, and audience signals.Scale outreach with more confidenceGenerate personalized communication and manage follow-up with insights tailored to your workflow.Validated by the expertsMeltwater influencer marketing has been named a Leader in the IDC MarketScape for both enterprise and SMB companies.Industry ReportWorldwide influencer management for SMB companiesDownload reportIndustry ReportWorldwide influencer marketing platforms for large enterprisesDownload reportReady to build a performance-driven influencer program?Discover authentic creators, manage campaigns end-to-end, and prove influencer ROI with Meltwater.Work Email *Request DemoInfluencer marketing FAQsHow does Meltwater influencer marketing prove ROI?Meltwater influencer marketing, proves ROI through comprehensive performance metrics including engagement rates, reach, and Estimated Media Value (EMV). Meltwater influencer marketing capabilities include campaign-level reporting showing engagement, conversions, and sales attribution through Shopify integration. You can track which influencers and specific posts generate the most sales and calculate true campaign ROI.Can I track conversions from influencer campaigns with Meltwater?Yes. Through the Meltwater influencer marketing Shopify integration, you can track sales conversions via unique discount codes and tracking links. The platform shows which influencers drive the most sales, with last-click attribution and detailed conversion data per campaign.How does Meltwater detect fake followers?Meltwater influencer marketing includes bot detection that analyzes account activity levels, dormancy patterns, and flags suspicious follower spikes. The platform featu",
+  "internal_links": [
+    "https://www.meltwater.com/en/pricing",
+    "https://www.meltwater.com/en/product-tours/influencer-marketing",
+    "https://www.meltwater.com/en/product-tours",
+    "https://www.meltwater.com/en/product-updates",
+    "https://www.meltwater.com/en/products"
+  ],
+  "quick_scan_done": true,
+  "deep_dive_text": "=== WEBSITE ===\nInfluencer marketingThe only influencer marketing solution that learns your brand's DNAPowered by personalized AI, end-to-end influencer marketing solution builds an intelligence layer around your brand — learning from your briefs, campaigns, and results to drive smarter decisions at every stage.Request a demoSee it in actionThe World’s Leading Brands Trust Meltwater Influencer MarketingLeading brands use Meltwater influencer marketing capabilities within Meltwater to move beyond spreadsheets, eliminate agency blind spots, and build performance-driven creator programs.Validated outcomesDon’t stop at comparing features. Start comparing outcomes.Independent research confirms that Meltwater helps teams increase ROI, reduce cost, and automate the work that slows campaigns down.307% ROIDo more than find creators. Triple your investment.$939K savedReduce influencer and creator costs with smarter execution and automation.80%+Efficiency boost — automate the busywork and focus on strategy.Built for every teamA complete, ROI-proving suite for every strategyMeltwater global flexes to fit your team’s goals—whether you need global governance, client-ready reporting, or direct revenue attribution.Global enterprisesReclaim control with centralized governance, HQ dashboards, and unified visibility across markets.AgencyMove faster across clients with scalable workflows, tailored discovery, and ready-to-share reporting.E-commerce teamsConnect creators to commerce with discount code tracking and real-time revenue attribution.Watch video“We use Meltwater´s Influencer Marketing Platform almost every day to search for micro and nano influencers.”Gareth CrewSocial and Digital Communications Lead EMEA at Canon$9,000in saved agency fees in one week37%campaign performance increase identified and quantifiedHow it worksFind high-impact partners, not just high follower countsMeltwater’s AI engine learns your brand and helps you discover creators who fit your goals, content style, and audience—so every decision gets smarter from the start.Train Meltwater on your brandStart with a brief or prompt about your brand persona, ideal creator style, target audience, and campaign goals.Discover stronger matchesMeltwater surfaces relevant creators from a 30M+ database based on your brand fit, content relevance, and audience signals.Scale outreach with more confidenceGenerate personalized communication and manage follow-up with insights tailored to your workflow.Validated by the expertsMeltwater influencer marketing has been named a Leader in the IDC MarketScape for both enterprise and SMB companies.Industry ReportWorldwide influencer management for SMB companiesDownload reportIndustry ReportWorldwide influencer marketing platforms for large enterprisesDownload reportReady to build a performance-driven influencer program?Discover authentic creators, manage campaigns end-to-end, and prove influencer ROI with Meltwater.Work Email *Request DemoInfluencer marketing FAQsHow does Meltwater influencer marketing prove ROI?Meltwater influencer marketing, proves ROI through comprehensive performance metrics including engagement rates, reach, and Estimated Media Value (EMV). Meltwater influencer marketing capabilities include campaign-level reporting showing engagement, conversions, and sales attribution through Shopify integration. You can track which influencers and specific posts generate the most sales and calculate true campaign ROI.Can I track conversions from influencer campaigns with Meltwater?Yes. Through the Meltwater influencer marketing Shopify integration, you can track sales conversions via unique discount codes and tracking links. The platform shows which influencers drive the most sales, with last-click attribution and detailed conversion data per campaign.How does Meltwater detect fake followers?Meltwater influencer marketing includes bot detection that analyzes account activity levels, dormancy patterns, and flags suspicious follower spikes. The platform featu\n\n=== https://www.meltwater.com/en/pricing ===\nBuilt for every stage of your growthMeltwater PricingFrom focused tools for growing teams to a unified intelligence platform for global enterprisesStarterSimple, powerful tools to get started with media, social, and AI intelligenceContact SalesChoose Your CapabilitiesMedia IntelligenceSocial listeningAI Visibility TrackingMedia RelationsBest ForSmall comms/marketing teamsStartups and scale-upsLimited in-house analyticsKey FeaturesMira AIAlerts & reportingPre-built dashboardsContact SalesProDeeper insights and cross-channel intelligence for growing brandsContact SalesChoose Your CapabilitiesMedia IntelligenceSocial listeningAI Visibility TrackingMedia RelationsBest ForRegional teamsMulti-channel marketing orgsData-driven comms teamsKey FeaturesMira AI - AdvancedCompetitive benchmarkingCustom dashboards & reportingContact SalesEnterpriseA unified intelligence platform for complex use cases across teamsContact SalesChoose Your CapabilitiesMedia IntelligenceSocial listeningAI Visibility TrackingMedia RelationsInfluencer MarketingBest ForLeading & Global brandsMultiple markets / stakeholdersAdvanced analytics requirementsKey FeaturesMira AI - Enterprise-gradeAPI & MCP IntegrationsGovernance, workflows & permissionsContact SalesAgencyBuilt for agencies managing multiple brands, clients, and campaignsContact SalesChoose Your CapabilitiesMedia IntelligenceSocial listeningAI Visibility TrackingMedia RelationsInfluencer MarketingBest ForStarter (small agencies / few clients)Growth (multi-client teams)Enterprise Agency (large portfolios, global scale)Key FeaturesMira AI - AdvancedAPI & MCP IntegrationsGovernance, workflows & permissionsContact SalesPlan ComparisonChoose the right fit for your teamCapabilitiesStarterProEnterpriseAgencyMedia IntelligenceSocial ListeningAI Visibility TrackingMedia RelationsInfluencer MarketingUnified Intelligence PlatformMira AIAPI & MCP IntegrationsCustomer SupportStandardAdvancedStandardAdvancedPremiumAdvancedStandardStart making decisions with confidence.See how one platform can power every decision across PR, communications, and marketing.Work Email *Request PricingPricing FAQsHow much does Meltwater cost?Meltwater uses tailored pricing rather than a one-size-fits-all list. Your quote is customized to your goals, the modules you choose, and the scale of your program. Typical factors include the breadth of sources and regions you want to monitor, volume of data and workflows, number of users, integrations, onboarding and support needs, and contract terms. The best next step is to outline your requirements with our team so we can recommend the right package and provide a custom proposal.Can I customize a plan?Yes. Meltwater plans are designed to be flexible and fully customizable. Every organization has different goals, audiences, and coverage requirements which is why we tailor each package to fit your needs. You can choose which solutions to include (such as media monitoring, GenAI Lens LLM Tracking, social listening, influencer marketing, and analytics), define your preferred regions and languages, set user access levels, and integrate with the tools you already use. Our team will collaborate with you to build a plan that aligns with your business priorities, ensuring you get the insights and functionality that matter most to you.Does Meltwater offer a free trial or demo?Meltwater does not offer a self-serve free trial, but you can request a free, human-guided demo with one of our product experts. During this session, our team will walk you through the platform, show how it can address your organization’s specific goals, and answer any questions about features, integrations, and reporting.Is there a minimum contract length?Each Meltwater contract is tailored to the client’s specific goals, coverage, and scope — there’s no one-size-fits-all term. However, most partnerships are structured on annual agreements, with a minimum contract length of 12 months. This allows enough time to establish meaningful benchmarks, integrate Meltwater’s insights into your workflows, and measure impact over time.Can I upgrade or downgrade my plan anytime?Because each Meltwater contract is individually tailored, any changes to your plan (such as adding new modules, expanding coverage, or adjusting usage) are handled on a case-by-case basis.Is there an onboarding or setup fee?For enterprise solutions or more complex setups, such as custom integrations, data imports, or multi-region configurations, there may be a one-time implementation or onboarding charge, which will be clearly outlined in your proposal. Your Meltwater representative will walk you through what to expect based on your specific setup and support requirements.What level of customer support is included?Meltwater provides 24/7 multi-channel support for all customers, including website and in-product live chat, email, and access to the Help Center, Meltwater Academy, and mCommunity.Where can I find a\n=== APP STORE ===\n",
+  "deep_dive_done": true,
+  "same_buyer_score": 1.0,
+  "same_job_score": 1.0,
+  "same_tier_score": 0.7,
+  "same_geo_score": 1.0,
+  "direct_substitute_score": 0.9,
+  "composite_score": 0.934,
+  "competition_category": "direct",
+  "competition_subtype": "substitute",
+  "competition_reason": "Meltwater's influencer marketing module performs the exact same primary job as Linksta: automating the influencer workflow and tracking performance-based ROI. They target the same buyer (marketing managers and e-commerce teams) and offer identical features like Shopify integration, discount code tracking, and revenue attribution.",
+  "evidence_quotes": [
+    "Connect creators to commerce with discount code tracking and real-time revenue attribution.",
+    "Meltwater influencer marketing capabilities include campaign-level reporting showing engagement, conversions, and sales attribution through Shopify integration.",
+    "Independent research confirms that Meltwater helps teams increase ROI, reduce cost, and automate the work that slows campaigns down."
+  ],
+  "evidence_urls": [
+    "https://www.meltwater.com/en/capabilities/influencer-marketing"
+  ],
+  "validated": false,
+  "excluded": false,
+  "exclusion_reason": ""
+}

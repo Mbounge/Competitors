@@ -1,0 +1,271 @@
+KOLI - KOL and Influencers Influencer Marketing Platform Only for iPhone Free · Designed for iPhone. Not verified for macOS. View in Mac App Store        5 Ratings  5.0       Age Rating 13+ Years Category     Business Developer  Influencer Pte Ltd Language EN English Size 70.9 MB                                  iPhone   Have you ever felt that it is getting harder to market your products on the social media?
+
+At KOLI, our mission is to help entrepreneurs and Brands like yours to get more exposure, leads and sales through social media influencers and Key Opinion Leaders.
+
+KOLI is short for Key Opinion Leaders & Influencers. We are on a journey to build the world’s largest community of influencers and become the go-to platform for brands before working with any influencer.
+
+Who are the people you can work with in KOLI?
+
+Social Media Influencers,
+Key Opinion Leaders (KOL),
+Celebrities
+Models
+Speakers
+Marketers
+Leaders
+Authors
+Are you an influencer who wants to promote for other brands?
+
+Benefits of being an influencer on KOLI:
+
+Showcase Past Works
+Greater Credibility
+More Connection
+Greater Exposure
+More Recognition
+Analytics of Your Followers
+What To Do Now?
+
+Download App
+Create Account
+Upload Photos and Past Works
+Analyse Your Followers’ Demographics
+Check Out Other Influencers’ Works
+Stay tuned as we bring you the opportunities to work with more brands.
+
+Let us work together to help you to achieve your dreams! moreRatings & Reviews   5.0 out of 5 5 Ratings               Great Influencers Marketing App for Micro Influencers       07/04/2021 Nicky Chang Smith KOLI is an amazing, easy to use app especially for micro influencers & for brand to search & hire hire Instagram & TikTok influencers. If you’re looking to promote your product & service, you can review the influencers seeing how many followers they have before engaging. It is also very easy to post your product & service for influencers to promote. MORE  Developer Response Hello Nicky Chang Smith, Thanks very much for your review. KOLI is the best app to easily connect with celebrities and social media influencers from Tiktok, Instagram, Clubhouse, and Facebook that you can work with. The app also provides details about the influencer.  MORE    Great Influencers Marketing App for Micro Influencers         07/04/2021 Nicky Chang Smith KOLI is an amazing, easy to use app especially for micro influencers & for brand to search & hire hire Instagram & TikTok influencers. If you’re looking to promote your product & service, you can review the influencers seeing how many followers they have before engaging. It is also very easy to post your product & service for influencers to promote. Developer Response 07/07/2021 Hello Nicky Chang Smith, Thanks very much for your review. KOLI is the best app to easily connect with celebrities and social media influencers from Tiktok, Instagram, Clubhouse, and Facebook that you can work with. The app also provides details about the influencer.   A good app to find influencers!       07/19/2020 Jivantika.y Shows many influencers I didn't know!   Developer Response Hello Jivantika, I'm happy you're pleased with KOLI. If there's something  we can improve on, please let us know. MORE    A good app to find influencers!         07/19/2020 Jivantika.y Shows many influencers I didn't know! Developer Response 12/09/2020 Hello Jivantika, I'm happy you're pleased with KOLI. If there's something  we can improve on, please let us know.  Great resource to hire Instagram and TikTok Influencer       01/31/2021 sharon.tanlg KOLI is a great place to hire KOL for Instagram and TikTok.   Saved me time and effort - fantastic resource to find influencer.   Developer Response Hi sharon.tanlg, thank you for trusting KOLI. We've made it efficient to users to find hot boys and hot girls. It's our goal to connect celebrities, social media influencers, and brands more easily. We're glad that KOLI has been useful to you. Thanks again. MORE    Great resource to hire Instagram and TikTok Influencer         01/31/2021 sharon.tanlg KOLI is a great place to hire KOL for Instagram and TikTok.   Saved me time and effort - fantastic resource to find influencer. Developer Response 07/07/2021 Hi sharon.tanlg, thank you for trusting KOLI. We've made it efficient to users to find hot boys and hot girls. It's our goal to connect celebrities, social media influencers, and brands more easily. We're glad that KOLI has been useful to you. Thanks again.  Koli Influencer Marketplace For Brands To Hire Social Media Influencers       02/01/2021 Jecho Varta Koli is an interesting Marketplace For Brands To Hire Social Media Influencers from Instagram, Tiktok, Facebook, YouTube and many other platforms. Brands can also search and collaborate with the KOL and other micro influencers here.   Developer Response Hello Jecho Varta, we're thankful for the 5-star rating. We're pleased that you find KOLI as a great platform to find social media influencers. With our app, you can message directly and collaborate with our community of social media influencers from Tiktok, Facebook, Instagram, and Clubhouse. We'd love to see your future collabs! MORE    Koli Influencer Marketplace For Brands To Hire Social Media Influencers         02/01/2021 Jecho Varta Koli is an interesting Marketplace For Brands To Hire Social Media Influencers from Instagram, Tiktok, Facebook, YouTube and many other platforms. Brands can also search and collaborate with the KOL and other micro influencers here. Developer Response 07/07/2021 Hello Jecho Varta, we're thankful for the 5-star rating. We're pleased that you find KOLI as a great platform to find social media influencers. With our app, you can message directly and collaborate with our community of social media influencers from Tiktok, Facebook, Instagram, and Clubhouse. We'd love to see your future collabs!   What’s New     Version History  Release Notes for KOLI Influencer Marketplace v2.58 (240)
+
+Major bug fixes including…
+- OpenSSL version issue fix
+- Influencer list loading issue fix 
+- Data safety improvements and fixes
+- About koli screen loading issue fix
+- Crash issue fixed on Click about koli button & FAQ button
+- Logout button visibility issue even user not logged in fixed
+
+Enjoy the new version of our social media KOL where brands can hire and collaborate with more influencers globally. 2.58(240) 05/29/2023 Release Notes for KOLI Influencer Marketplace v2.58 (240)
+
+Major bug fixes including…
+- OpenSSL version issue fix
+- Influencer list loading issue fix 
+- Data safety improvements and fixes
+- About koli screen loading issue fix
+- Crash issue fixed on Click about koli button & FAQ button
+- Logout button visibility issue even user not logged in fixed
+
+Enjoy the new version of our social media KOL where brands can hire and collaborate with more influencers globally. 2.58 (240) 05/24/2023 Release Notes for KOLI Influencer Marketplace v2.54 (232)
+
+Major Bug fixes including…
+- Campaign creation issue fixed
+- Chat screen crash issue fixed
+
+Enjoy the new version of our social media KOL where brands can hire hire and collaborate with more influencers globally. 2.54 (252) 04/26/2023 Release notes:
+Major bug fixes
+facebook login button removed 
+instagram connection removed
+Minor UI changes 2.53 (230) 04/25/2023 Release notes:
+Major bug fixes
+facebook login button removed 
+instagram connection removed
+Minor UI changes 2.52 (229) 12/20/2022 Release notes:
+Major bug fixes
+facebook login button removed 
+instagram connection removed
+Minor UI changes 2.51 (228) 12/18/2022 KOLI  Social Media Micro Influencer Marketplace App Updates For Version 2.50 (227):
+
+- Removed FB login (All accounts linked by Facebook will no longer be usable)
+- Removed Instagram connection (All social media URL and follower count will be updated manually by Influencer)
+- Brand New UI
+- Improved UX  for influencer search and marketplace listings
+- Included more interest categories for the influencers
+- Default listing for influencer by nearest location to you
+- Date of birth will be no longer be displayed
+- Last active status is removed in profile page
+- Show "any" value for gender, followers, country 
+- Homepage menu included
+- Influencers can correctly display their Facebook and Instagram link and followers
+- Other minor bug fixes
+
+Please enjoy the new KOLI app improvements! 2.50 (227) 09/27/2022 Koli App Updates Version 2.21 (220)
+Release Notes :
+- Sign up timeout after 20 seconds 
+- Chat notification bug fixed.
+- Easier navigation for missing details
+- Improved collaboration flow 2.21(221) 08/10/2022 Koli App Updates Version 2.21 (220)
+Release Notes :
+- Sign up timeout after 20 seconds 
+- Chat notification bug fixed.
+- Easier navigation for missing details
+- Improved collaboration flow 2.21(220) 08/03/2022 Koli Influencer App Updates:
+- Expiration date visible in campaign details
+- User can select ANY category during Campaign Creation
+- Issue resolved when details are not updating in profile page
+- User can navigate to chat screen via clicking on profile image of influencer or brand
+- UI changes & spacing issue fixed between message and time
+- Crash issue fixed after sign in using Facebook
+- Other UI Improvements 2.20(218) 05/27/2022 Koli release notes:
+
+Koli Social Media Micro Influencer
+ Marketplace App Updates:
+- Filter Influencers by their social type
+- Filter Influencer by country and state
+- Brands can edit campaigns even after campaign is approved
+- Brands can create campaigns with default expiry date of 6 months
+- Bug Fixes and Major UI Changes & Improvements
+
+Enjoy the New Koli Improvements 2.19.4(212) 01/19/2022 KOLI  Social Media Micro Influencer Marketplace App Updates:
+
+Campaign Application: Now Influencers can apply for product sponsor campaigns.
+
+Campaign Creation:  When brand is selecting category of campaign, pressing back button will confirm whether he wants to undo the changes or stay on the category selection page.
+
+Messaging: Text arrival time has been switched from left side to the right side of the chat bubble. We have also fixed the issue of keyboard overlapping the text box. We have also improved the UI of the chat by increasing the spacing in the message box. Previously the height of message was too low hence message was not readable to some users.
+
+Influencer Search: We have added the social app filtering functionality. Users can now filter out the influencer based on the different types of social media apps.
+
+We are always taking your feedback to improve the app. Enjoy the new update! 2.19.3(204) 11/21/2021 KOLI Social Media Micro Influencer Marketplace App Updates:
+2.18 (180)
+
+
+
+- Bug Fix: Removed the validation warning if there is at least one country selected during campaign creation.
+
+- Bug Fix: Campaign creation issue fixed due to a bug which prevented brand from selecting country of influencer.
+
+
+
+Please enjoy the new KOLI updates where brands can get connected with influencers from TikTok, Facebook, Clubhouse, Instagram, Livestream, LinkedIn, and many other platforms! 2.18 (180) 09/10/2021 KOLI Social Media Micro Influencer Marketplace App Updates:
+
+Facebook login issue with certain phone models solved. Campaign creation issue with certain phone models solved.
+Influencer page shows the selected sorting option.
+The counter offer price is now reflected correctly.
+Added toast message and closed the current screen once a campaign is successfully completed.
+UI of app is more refined
+Bugs Fixes
+Performance improved
+Please enjoy the new KOLI updates where brands can get connected with influencers from TikTok, Facebook, Clubhouse, Instagram, Livestream, LinkedIn, and many other platforms! 2.17 07/29/2021 KOLI Social Media Micro-Influencer Marketplace Updates:
+
+	▪	Completely new KOLI home page with categorized campaigns
+	▪	Deep-links added to share the URLs of campaigns with friends directly 
+	▪	Menu options rearranged for better customer experience 
+	▪	Refined the influencer hiring flow
+	▪	Now pages have faster load times
+
+Please enjoy the new KOLI updates where brands can get connected with influencers from TikTok, Facebook, Clubhouse, Instagram, Livestream, LinkedIn, and many other platforms! 2.16 05/21/2021 KOLI Social Media Micro-Influencer Marketplace Updates:
+
+▪ New role types (Agency + others) during signup
+▪ Option for influencers to make details private (Phone, Email)
+▪ Users can now share the URL to the collaborations on Koli 
+▪ My application page crash fixed
+▪ Instagram linking issue handled
+▪ Performance improved
+▪ Other Bugs fixed
+
+Please enjoy the new KOLI updates where brands can get connected with influencers from TikTok, Facebook, clubhouse, livestream, LinkedIn and many other platforms! 2.15 04/20/2021 KOLI Social Media Micro-Influencer Marketplace Updates:
+
+▪ New campaign type options added in create campaign
+
+▪ Campaign filter enhanced with more options
+
+▪ New version of KOLI app info shown in home page
+
+▪ Creation of campaign flow enhanced with more options
+
+▪ Recent search history added on campaign search and influencer search
+
+ Please enjoy the new KOLI updates! 2.14 04/06/2021 KOLI Social Media Micro-Influencer Marketplace Updates:
+
+	▪	Chat messaging between brands and influencers and notifications are made faster and efficient
+	▪	The “Best matches” category has been added for brands to select influencers more easily during their collaboration campaigns.
+	▪	New option for brands to shortlist the influencers' applications to review later
+	▪	Creation of campaign flow enhanced with more options and interactive flow
+	▪	Signup flow redesigned and optimized to get completed in lesser steps for new influencers and brands
+
+Please enjoy the new KOLI updates! 2.13 03/16/2021 KOLI Social Media Influencer Marketplace Updates:
+
+	▪	Fast loading of data with optimised response time 
+	▪	Better campaign listing results 
+	▪	Brands can modify the campaign details after submission 
+	▪	Updated the glossary to make it easy to understand 
+	▪	Now users can block and unblock other users 
+	▪	Brands can set country and expiry date while creating a campaign 
+	▪	UI and performance improvement 
+	▪	Greater effectiveness for Instagram, Tiktok, Youtube, Clubhouse, Facebook and other social media influencers to get jobs on KOLI
+
+Enjoy the new update! 2.12 02/25/2021 KOLI Social Media Influencer Marketplace Updates:
+
+	▪	A lot more influencers added in influencer display tab
+	▪	Allowance of full view of KOLI’s system notifications
+	▪	Users can add multiple screenshot / photos while making a report on KOLI Helpdesk
+	▪	New designs and sorting options for Influencers 
+	▪	Bug fixes 
+	▪	Performance enhanced 
+
+We recommend you to
+- As an influencer, connect your Instagram account on our app for greater brand exposure and attract potential business deals
+- As a brand, post high quality photos and an attractive budget to attract and hire more influencers
+
+We are always taking your feedback to improve the app. Enjoy the new update! 2.11 02/01/2021 KOLI Social Media Micro Influencer Marketplace Updates:
+
+	▪	Now KOLI have more categories for Collaborations such as “Sponsored Products” and “ShoutOut Exchange” options.
+	▪	All new messaging experience with refined user interface, better positioning of chat icon and enhanced performance  		
+	▪	Well handled notifications redirection for better user experience on KOLI
+	▪	Shimmering screen added while loading the informations and photos on the app 
+	▪	Influencer hiring flow made simple for brands 
+	▪	Adding bank details now simplified 
+	▪	Time display format improved	 		
+	▪	Updated bottom tab bar button to have better user experience
+	▪	Notification inbox has been updated with better UI and more useful information to keep you updated 	
+	▪	Pulldown to refresh page function added on screens to update the latest information anytime
+	▪	New way to sort the influencer according to their location, showing nearest influencers to you 
+	▪	Image caching issues fixed
+	▪	Performance improved
+
+Please enjoy the new update of the app. 
+
+We recommend you to 
+- As an influencer, connect your Instagram account on our app for greater brand exposure and attract potential business deals
+- As a brand, post nice photos and a higher budget to hire more quality influencers
+
+We are always taking your feedback to improve the app. Enjoy the new update! 2.1 01/21/2021 KOLI Social Media Micro Influencer Marketplace Updates:
+
+	◦	Influencer campaign list UI refined
+	◦	Chat screens UI made more beautiful and more simple  
+	◦	Navigation to KOLI user profile added from chat page
+	◦	Other bug fixes
+	◦	Performance enhanced 2.0.12 11/12/2020 KOLI Social Media Micro Influencer Marketplace Updates:
+
+	▪	Creating campaigns made simpler
+	▪	Full sized campaign images 
+	▪	Now brands will see the recommended influencers for their campaigns 
+	▪	Navigation between applicants and campaign details made simpler 
+	▪	Refined bottom tab icons 
+	▪	Users can control their notification settings from new menu added
+	▪	Collaborations can be done by Brands making custom offers and accepting applications from influencers
+	▪	All new crop feature added for campaign images uploading 2.0.11 10/15/2020 KOLI Social Media Micro Influencer Marketplace Updates:
+
+	▪	Social media Influencers can track their applications of campaigns 
+	▪	Brands and marketers can create campaign with a simplistic flow.
+	▪	UI of app is more refined
+	▪	Bugs Fixes 
+	▪	Performance improved 2.0.10 09/19/2020 KOLI Social Media Micro Influencer Marketplace App Updates:
+
+    ▪    Application for campaigns made simplified for Influencers expressing their interest 
+    ▪    Brands can select more than 1 photo from their photo album to upload during campaign creation
+    ▪    Campaigns Images full view option added
+    ▪    Brands can edit the campaigns anytime now, even after posting the campaign
+    ▪    Language and words on the app made more simple. 
+    ▪    Edit / update profile process simplified.
+    ▪    UI of app is more refined
+    ▪    Bugs Fixes 
+    ▪    Performance improved 2.0.9 09/14/2020  Release Notes for KOLI Influencer Marketplace v2.58 (240)
+
+Major bug fixes including…
+- OpenSSL version issue fix
+- Influencer list loading issue fix 
+- Data safety improvements and fixes
+- About koli screen loading issue fix
+- Crash issue fixed on Click about koli button & FAQ button
+- Logout button visibility issue even user not logged in fixed
+
+Enjoy the new version of our social media KOL where brands can hire and collaborate with more influencers globally. more Version 2.58(240) 05/29/2023App Privacy     App Privacy  The developer, Influencer Pte Ltd, indicated that the app’s privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the developer’s privacy policy . To help you better understand the developer’s responses, see Privacy Definitions and Examples . Privacy practices may vary, for example, based on the features you use or your age. Learn More     Data Not Linked to You The following data, which may be collected but is not linked to your identity, may be used for the following purposes:  App Functionality  Financial Info Payment Info Location Precise Location Contact Info Physical AddressEmail AddressName User Content Photos or Videos Diagnostics Crash Data  The developer, Influencer Pte Ltd, indicated that the app’s privacy practices may include handling of data as described below. For more information, see the developer’s privacy policy .   Data Not Linked to You The following data may be collected but it is not linked to your identity:  Financial Info  Location  Contact Info  User Content  Diagnostics    Privacy practices may vary, for example, based on the features you use or your age. Learn More Accessibility    The developer has not yet indicated which accessibility features this app supports. Learn More Information   Seller Influencer Pte Ltd  Size 70.9 MB  Category Business  Compatibility Requires iOS 12.0 or later.  iPhoneRequires iOS 12

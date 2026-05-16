@@ -1,0 +1,28 @@
+{
+  "canonical_name": "Linksta",
+  "official_domain": "linksta.app",
+  "official_url": "https://linksta.app",
+  "developer_name": "Linksta",
+  "logo_description": "A stylized purple link icon or 'L' shape on a dark background.",
+  "primary_colors": [
+    "#8A2BE2",
+    "#121212"
+  ],
+  "brand_style": "Modern, data-driven, and professional with a dark theme and vibrant purple accents.",
+  "site_screenshot_path": "runs/run_20260516_083946/screenshots/target_official_site.png",
+  "app_store_listing": null,
+  "play_store_listing": null,
+  "crunchbase_url": "",
+  "linkedin_url": "",
+  "twitter_handle": "",
+  "founded_year": "",
+  "hq_location": "Bratislava, Slovakia",
+  "identity_confidence": "medium",
+  "identity_score": 0.75,
+  "identity_sources": [
+    "https://linksta.app"
+  ],
+  "identity_conflicts": [],
+  "impostor_apps": [],
+  "verification_notes": "high"
+}

@@ -1,0 +1,49 @@
+{
+  "canonical_name": "GRAET",
+  "official_domain": "graet.com",
+  "official_url": "https://www.graet.com",
+  "developer_name": "GRAET",
+  "logo_description": "The word 'GRAET' in a bold, white, italicized sans-serif font.",
+  "primary_colors": [
+    "#0047FF",
+    "#FFFFFF"
+  ],
+  "brand_style": "Professional, athletic, and data-driven, featuring high-action hockey photography and a modern blue gradient aesthetic.",
+  "site_screenshot_path": "runs/run_20260515_033435/screenshots/target_official_site.png",
+  "app_store_listing": {
+    "store": "appstore",
+    "url": "https://apps.apple.com/ca/app/graet-hockey-news-scouting/id6479995330",
+    "app_name": "GRAET: Hockey News & Scouting",
+    "developer_name": "Graet",
+    "developer_id": "6479995330",
+    "description": "GRAET is the here for young hockey players aged 13 to 19 who wanna pursue a professional career. Wheth",
+    "rating": "4.8",
+    "review_count": "16",
+    "icon_description": "A rounded square with a blue gradient background featuring a large, stylized white letter 'G'.",
+    "screenshot_path": "runs/run_20260515_033435/screenshots/appstore_graet.png",
+    "visual_match_score": 1.0,
+    "is_official": true,
+    "confidence": 1.0,
+    "verification_notes": "The developer name 'Graet' matches the company name, and the visual branding, including the specific 'GRAET' logo font and hockey-focused content, is identical between the website and the App Store listing."
+  },
+  "play_store_listing": null,
+  "crunchbase_url": "https://www.crunchbase.com/organization/graet",
+  "linkedin_url": "",
+  "twitter_handle": "",
+  "founded_year": "",
+  "hq_location": "",
+  "identity_confidence": "medium",
+  "identity_score": 0.81,
+  "identity_sources": [
+    "https://www.graet.com",
+    "https://www.crunchbase.com/organization/graet"
+  ],
+  "identity_conflicts": [
+    {
+      "source": "crunchbase",
+      "conflict": "The provided text is a verification/security challenge page and does not contain any company information for GRAET."
+    }
+  ],
+  "impostor_apps": [],
+  "verification_notes": "high"
+}
